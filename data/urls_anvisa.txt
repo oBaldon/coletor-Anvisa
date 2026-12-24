@@ -417,6 +417,7 @@ https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&
 https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=POR&numeroAto=00001184&seqAto=000&valorAno=2023&orgao=ANVISA/MS&cod_modulo=310&cod_menu=8542
 https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=POR&numeroAto=00001211&seqAto=000&valorAno=2022&orgao=ANVISA/MS&cod_modulo=310&cod_menu=8542
 https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=POR&numeroAto=00001351&seqAto=000&valorAno=2026&orgao=ANVISA/MS&cod_modulo=310&cod_menu=8542
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=POR&numeroAto=00001379&seqAto=000&valorAno=2026&orgao=ANVISA/MS&cod_modulo=134&cod_menu=9451
 https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=POR&numeroAto=00001409&seqAto=000&valorAno=2023&orgao=ANVISA/MS&cod_modulo=310&cod_menu=8542
 https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=POR&numeroAto=00001484&seqAto=000&valorAno=2025&orgao=DC/ANVISA/MS&cod_modulo=310&cod_menu=8542
 https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=POR&numeroAto=00001514&seqAto=000&valorAno=2024&orgao=ANVISA/MS&cod_modulo=310&cod_menu=8542
